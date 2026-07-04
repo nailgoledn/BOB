@@ -1,0 +1,17 @@
+{
+  "name":"bob",
+  "private":true,
+  "version":"0.1.0",
+  "workspaces":[
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts":{
+    "dev":"echo Starting BoB",
+    "build":"echo Building BoB",
+    "test":"echo Testing BoB"
+  },
+  "engines":{
+    "node":">=20 <21"
+  }
+}
